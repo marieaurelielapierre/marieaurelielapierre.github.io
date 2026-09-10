@@ -18,3 +18,4 @@ extra.publications_types = [
   { title = "Work in progress", type = "wip" },
 ]
 +++
+
