@@ -12,10 +12,10 @@ extra.hidden_nav = false
 
 extra.publications_types = [
   #{ title = "Journal articles", type = "journals" },
-  #{ title = "Thesis", type = "thesis" },
   #{ title = "Conferences and workshops ", type = "conferences" },
   { title = "Working papers", type = "wp" },
   { title = "Work in progress", type = "wip" },
+  { title = "In my PhD Thesis", type = "thesis" },
 ]
 +++
 

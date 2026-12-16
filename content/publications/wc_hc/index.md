@@ -5,8 +5,8 @@ date = 2025-06-26
 [extra]
 authors = ["Marie Aurélie Lapierre"]
 year = 2025
-type = "wip"
-publication_types = "Work in progress"
+type = "thesis"
+publication_types = "In my PhD Thesis"
 #url_pdf = "path to wp"
 #url_slides = "path to slides"
 +++
@@ -22,3 +22,8 @@ The results reveal two distinct periods: (i) a first 2012-2015 period in which b
 housing mitigates part of this divergence: excluding social housing from the index amplifies the estimated gap in compensation. 
 This paper thus contributes to the understanding of affordable housing issues in France by highlighting a crucial yet often overlooked dimension: the unequal wage compensation for housing costs across skill levels.
 </p>
+
+<p align="justify"> 
+A version of this article can be found in my PhD Thesis <a href="https://theses.fr/2025LYO20038">here</a>.
+</p>
+

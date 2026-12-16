@@ -5,7 +5,7 @@ page_template="page.html"
 sort_by="weight"
 
 [extra]
-title = "Data Analyst"
+title = "Data Analyst | PhD in Economics"
 
 interests = [
   "Urban economics",
@@ -42,7 +42,7 @@ Welcome to my website! I am Marie Aurélie Lapierre, a Data Analyst at the direc
 </p>
 
 <p align="justify">
-Before joining the Ministry, I was a postdoctoral researcher at Université Paris Dauphine-PSL (LEDa), under <a href="https://sites.google.com/view/laurakhoury/home">Laura Khoury</a>'s Junior Professor Chair. I obtained my PhD from Université Lumière Lyon 2 and GATE-LSE, supervised by <a href="https://www.cergic-lyon.fr/florence-goffette-nagot">Florence Goffette-Nagot</a>. During this time, I also served as a Temporary Lecturer at CY Cergy Paris Université and THEMA.
+Before joining the Ministry, I was a postdoctoral researcher at Université Paris Dauphine-PSL (LEDa), under <a href="https://sites.google.com/view/laurakhoury/home">Laura Khoury</a>'s Junior Professor Chair. I obtained my PhD in Economics from Université Lumière Lyon 2 and GATE-LSE, supervised by <a href="https://www.cergic-lyon.fr/florence-goffette-nagot">Florence Goffette-Nagot</a>. During this time, I also served as a Temporary Lecturer at CY Cergy Paris Université and THEMA.
 </p>
 
 <p align="justify">
